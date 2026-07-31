@@ -1,0 +1,1081 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tugas PKKMB FEB UPNVJ 2026</title>
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" href="https://scontent.cdninstagram.com/v/t51.82787-19/736539951_18110402990319095_8309031530893823098_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=111&ccb=7-5&_nc_sid=f7ccc5&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=VEwzbor0PmIQ7kNvwEa3_JX&_nc_oc=AdrndSP9WCH18rMgshUQIURyhqM0PYLphOibwyLh_67sJa3SO_wxWM-NZGXqvdli-S4&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=uex_rqUoNA3_uTa4wIgJDQ&_nc_ss=7aa8c&oh=00_AQGtjVszPiaNoD4fieMeQ6NqDlkuYEhvWvmeuMzO8Z4OQg&oe=6A724C1A">
+<link rel="apple-touch-icon" href="https://scontent.cdninstagram.com/v/t51.82787-19/736539951_18110402990319095_8309031530893823098_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=111&ccb=7-5&_nc_sid=f7ccc5&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=VEwzbor0PmIQ7kNvwEa3_JX&_nc_oc=AdrndSP9WCH18rMgshUQIURyhqM0PYLphOibwyLh_67sJa3SO_wxWM-NZGXqvdli-S4&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=uex_rqUoNA3_uTa4wIgJDQ&_nc_ss=7aa8c&oh=00_AQGtjVszPiaNoD4fieMeQ6NqDlkuYEhvWvmeuMzO8Z4OQg&oe=6A724C1A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0b1220;
+    --panel:#121b30;
+    --panel-alt:#182444;
+    --hairline:rgba(201,170,90,0.16);
+    --hairline-strong:rgba(201,170,90,0.32);
+    --brass:#9c7a3c;
+    --brass-light:#c9aa5a;
+    --heading:#f4eee0;
+    --body-text:#aeb8cc;
+    --body-text-soft:#8891a6;
+    --yellow:#f2c230;
+    --yellow-deep:#caa10f;
+    --green:#3f9d6c;
+    --green-deep:#2f7d54;
+    --red:#e2564a;
+    --red-deep:#c33d32;
+    --slate:#4a5674;
+    --radius:14px;
+    --shadow: 0 10px 30px -12px rgba(0,0,0,0.55);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:
+      radial-gradient(1200px 600px at 12% -10%, rgba(156,122,60,0.10), transparent 60%),
+      radial-gradient(900px 500px at 100% 0%, rgba(63,157,108,0.06), transparent 55%),
+      var(--ink);
+    color:var(--body-text);
+    font-family:'Inter',system-ui,sans-serif;
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,h4{font-family:'Fraunces',serif; color:var(--heading); margin:0;}
+  a{color:var(--brass-light);}
+  code, .mono{font-family:'IBM Plex Mono',monospace;}
+  ::selection{background:rgba(201,170,90,0.3);}
+  :focus-visible{outline:2px solid var(--brass-light); outline-offset:2px; border-radius:4px;}
+
+  .wrap{max-width:900px; margin:0 auto; padding:28px 20px 80px;}
+
+  /* ---------- HEADER ---------- */
+  header.top{
+    display:flex; align-items:center; gap:16px;
+    padding-bottom:22px; margin-bottom:22px;
+    border-bottom:1px solid var(--hairline);
+    animation:riseIn .7s ease both;
+  }
+  header.top img.logo{
+    width:56px;height:56px;border-radius:50%;
+    object-fit:cover; border:2px solid var(--brass);
+    box-shadow: 0 0 0 4px rgba(156,122,60,0.12);
+    flex-shrink:0; background:var(--panel);
+  }
+  header.top .titles{min-width:0;}
+  header.top .eyebrow{
+    font:600 11px/1 'IBM Plex Mono'; letter-spacing:.14em; text-transform:uppercase;
+    color:var(--brass-light); margin-bottom:6px; display:block;
+  }
+  header.top h1{font-size:clamp(20px,3.6vw,28px); font-weight:600; letter-spacing:-0.01em;}
+  header.top p{margin:6px 0 0; color:var(--body-text-soft); font-size:14px;}
+
+  @keyframes riseIn{from{opacity:0; transform:translateY(-8px);} to{opacity:1; transform:translateY(0);}}
+  @media (prefers-reduced-motion:reduce){ *{animation:none !important; transition:none !important;} }
+
+  /* ---------- PROGRESS RIBBON ---------- */
+  .progress-card{
+    background:var(--panel); border:1px solid var(--hairline);
+    border-radius:var(--radius); padding:20px 22px; margin-bottom:18px;
+    box-shadow:var(--shadow);
+  }
+  .progress-top{display:flex; justify-content:space-between; align-items:baseline; gap:10px; flex-wrap:wrap; margin-bottom:14px;}
+  .progress-top h2{font-size:16px; font-weight:600;}
+  .progress-pct{font:700 26px/1 'IBM Plex Mono'; color:var(--brass-light);}
+  .ribbon-track{
+    position:relative; height:16px; border-radius:999px;
+    background:repeating-linear-gradient(135deg, var(--panel-alt) 0 10px, #1c2a4c 10px 20px);
+    border:1px solid var(--hairline); margin:22px 4px 26px;
+  }
+  .ribbon-fill{
+    height:100%; border-radius:999px;
+    background:linear-gradient(90deg, var(--brass), var(--brass-light));
+    transition:width .7s cubic-bezier(.4,0,.2,1);
+  }
+  .ribbon-medal{
+    position:absolute; top:50%; width:36px; height:36px; border-radius:50%;
+    transform:translate(-50%,-50%);
+    background:radial-gradient(circle at 35% 30%, #e8ce8f, var(--brass) 65%, #7a5e2c);
+    border:2px solid var(--ink); box-shadow:0 4px 10px rgba(0,0,0,.5);
+    display:flex; align-items:center; justify-content:center;
+    font:700 10px/1 'IBM Plex Mono'; color:#241a08;
+    transition:left .7s cubic-bezier(.4,0,.2,1);
+  }
+  .stat-row{display:flex; gap:10px; flex-wrap:wrap;}
+  .stat-chip{
+    font-size:12.5px; padding:6px 12px; border-radius:999px;
+    border:1px solid var(--hairline); background:var(--panel-alt); color:var(--body-text);
+    display:flex; align-items:center; gap:6px;
+  }
+  .dot{width:7px;height:7px;border-radius:50%; display:inline-block;}
+  .dot.belum{background:var(--slate);}
+  .dot.setengah{background:var(--yellow);}
+  .dot.selesai{background:var(--green);}
+
+  /* ---------- FILTER ---------- */
+  .filters{display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;}
+  .filter-btn{
+    font-family:'Inter'; font-size:13px; font-weight:600; color:var(--body-text-soft);
+    background:var(--panel); border:1px solid var(--hairline); padding:8px 14px;
+    border-radius:999px; cursor:pointer; transition:all .15s ease;
+  }
+  .filter-btn:hover{border-color:var(--hairline-strong); color:var(--heading);}
+  .filter-btn.active{background:var(--panel-alt); border-color:var(--brass); color:var(--heading);}
+
+  /* ---------- BANNERS / COLLAPSIBLES ---------- */
+  .banner{
+    display:flex; gap:14px; align-items:flex-start; justify-content:space-between; flex-wrap:wrap;
+    background:linear-gradient(180deg, rgba(156,122,60,0.10), rgba(156,122,60,0.03));
+    border:1px solid var(--hairline-strong); border-radius:var(--radius);
+    padding:14px 16px; margin-bottom:16px; font-size:13.5px;
+  }
+  .banner .txt{flex:1; min-width:220px; color:var(--body-text);}
+  .banner .txt strong{color:var(--heading);}
+  .banner .actions{display:flex; gap:8px; flex-shrink:0;}
+  .btn{
+    font-family:'Inter'; font-weight:600; font-size:13px; cursor:pointer; border:none;
+    padding:9px 15px; border-radius:9px; transition:all .15s ease; white-space:nowrap;
+  }
+  .btn-brass{background:var(--brass); color:#1b1204;}
+  .btn-brass:hover{background:var(--brass-light);}
+  .btn-ghost{background:transparent; color:var(--body-text-soft); border:1px solid var(--hairline);}
+  .btn-ghost:hover{color:var(--heading); border-color:var(--hairline-strong);}
+
+  details.shortcut{
+    border:1px solid var(--hairline); border-radius:var(--radius); margin-bottom:22px;
+    background:var(--panel); overflow:hidden;
+  }
+  details.shortcut summary{
+    cursor:pointer; list-style:none; padding:14px 18px; font-weight:600; color:var(--heading);
+    display:flex; align-items:center; justify-content:space-between; font-size:14px;
+  }
+  details.shortcut summary::-webkit-details-marker{display:none;}
+  details.shortcut summary::after{content:'+'; font-family:'IBM Plex Mono'; color:var(--brass-light); font-size:18px;}
+  details.shortcut[open] summary::after{content:'–';}
+  .shortcut-body{padding:0 18px 18px; font-size:13.5px; color:var(--body-text-soft);}
+  .shortcut-body h4{font-size:12.5px; color:var(--brass-light); margin:12px 0 6px; font-family:'Inter'; text-transform:uppercase; letter-spacing:.06em;}
+  .shortcut-body ol{margin:0 0 0 18px; padding:0;}
+  .shortcut-body li{margin-bottom:4px;}
+
+  /* ---------- TASK CARD ---------- */
+  .task-list{display:flex; flex-direction:column; gap:16px;}
+  .task{
+    position:relative; background:var(--panel); border:1px solid var(--hairline);
+    border-radius:var(--radius); padding:20px 22px 20px 26px; box-shadow:var(--shadow);
+    border-left:4px solid var(--slate); transition:border-color .3s ease;
+  }
+  .task.status-setengah{border-left-color:var(--yellow);}
+  .task.status-selesai{border-left-color:var(--green);}
+  .task.status-belum.urgent{border-left-color:var(--red);}
+
+  .task-head{display:flex; gap:14px; align-items:flex-start; flex-wrap:wrap; justify-content:space-between;}
+  .task-head-left{display:flex; gap:14px; align-items:flex-start; min-width:0;}
+  .task-num{
+    font:700 13px/1 'IBM Plex Mono'; color:var(--brass-light);
+    background:var(--panel-alt); border:1px solid var(--hairline);
+    width:34px; height:34px; border-radius:9px; display:flex; align-items:center; justify-content:center;
+    flex-shrink:0; margin-top:2px;
+  }
+  .task-title-block{min-width:0;}
+  .task-title-block h3{font-size:18px; font-weight:600; line-height:1.3;}
+  .meta-row{display:flex; gap:8px; flex-wrap:wrap; margin-top:8px;}
+  .chip{
+    font-size:11.5px; font-weight:600; padding:4px 10px; border-radius:999px;
+    border:1px solid var(--hairline); color:var(--body-text-soft); background:var(--panel-alt);
+  }
+  .chip.cat{color:var(--brass-light); border-color:var(--hairline-strong);}
+  .chip.urgency{font-family:'IBM Plex Mono'; font-weight:600;}
+  .chip.urgency.normal{color:var(--body-text-soft);}
+  .chip.urgency.soon{color:var(--yellow); border-color:rgba(242,194,48,0.35); background:rgba(242,194,48,0.08);}
+  .chip.urgency.critical{color:var(--red); border-color:rgba(226,86,74,0.4); background:rgba(226,86,74,0.1);}
+  .chip.status-badge.belum{color:var(--body-text-soft);}
+  .chip.status-badge.setengah{color:var(--yellow); border-color:rgba(242,194,48,0.4); background:rgba(242,194,48,0.1);}
+  .chip.status-badge.selesai{color:var(--green); border-color:rgba(63,157,108,0.4); background:rgba(63,157,108,0.1);}
+
+  .deadline-line{
+    margin-top:12px; font-size:13.5px; color:var(--heading); display:flex; gap:8px; align-items:center;
+    font-family:'IBM Plex Mono'; font-size:12.5px;
+  }
+  .deadline-line .lbl{color:var(--body-text-soft); font-family:'Inter'; font-size:12.5px;}
+
+  .task-note{
+    margin-top:10px; font-size:13px; color:var(--body-text-soft); background:var(--panel-alt);
+    border:1px dashed var(--hairline-strong); border-radius:9px; padding:8px 12px;
+  }
+
+  .task-body{margin-top:16px;}
+  .summary-txt{font-size:14.5px; color:var(--body-text); margin:0 0 14px;}
+  .section-heading{
+    font-family:'Inter'; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:.07em;
+    color:var(--brass-light); margin:16px 0 8px;
+  }
+  .rules{margin:0; padding-left:20px; font-size:14px; color:var(--body-text);}
+  .rules li{margin-bottom:7px;}
+  .rules li strong{color:var(--heading);}
+  .rules li code{background:var(--panel-alt); padding:1px 6px; border-radius:5px; font-size:12.5px; color:var(--brass-light);}
+
+  table.ribbon-table{width:100%; border-collapse:collapse; margin:10px 0 6px; font-size:13.5px;}
+  table.ribbon-table th, table.ribbon-table td{
+    text-align:left; padding:8px 10px; border-bottom:1px solid var(--hairline);
+  }
+  table.ribbon-table th{color:var(--brass-light); font-weight:600; font-size:12px; text-transform:uppercase; letter-spacing:.04em;}
+  table.ribbon-table td{color:var(--body-text);}
+
+  .hashtags{display:flex; gap:6px; flex-wrap:wrap; margin-top:8px;}
+  .hashtags span{
+    font-family:'IBM Plex Mono'; font-size:12px; color:var(--brass-light);
+    background:var(--panel-alt); border:1px solid var(--hairline); padding:3px 9px; border-radius:6px;
+  }
+
+  .link-row{display:flex; flex-wrap:wrap; gap:8px; margin-top:16px;}
+  .link-pill{
+    display:inline-flex; align-items:center; gap:6px; text-decoration:none;
+    font-size:12.5px; font-weight:600; color:var(--heading);
+    background:var(--panel-alt); border:1px solid var(--hairline-strong); padding:7px 13px;
+    border-radius:9px; transition:all .15s ease;
+  }
+  .link-pill:hover{background:rgba(156,122,60,0.18); border-color:var(--brass);}
+  .link-pill .arrow{color:var(--brass-light);}
+
+  .task-footer{
+    margin-top:18px; padding-top:16px; border-top:1px solid var(--hairline);
+    display:flex; gap:10px; flex-wrap:wrap; align-items:center; justify-content:space-between;
+  }
+  .footer-actions{display:flex; gap:8px; flex-wrap:wrap;}
+  .action-btn{
+    font-family:'Inter'; font-size:13px; font-weight:600; cursor:pointer;
+    padding:9px 14px; border-radius:9px; border:1px solid var(--hairline-strong);
+    background:var(--panel-alt); color:var(--body-text); display:inline-flex; align-items:center; gap:7px;
+    transition:all .15s ease;
+  }
+  .action-btn:hover{border-color:var(--brass);}
+  .action-btn.done-btn.is-active{background:rgba(63,157,108,0.16); border-color:var(--green); color:#bfe9d2;}
+  .action-btn.half-btn.is-active{background:rgba(242,194,48,0.16); border-color:var(--yellow); color:#ffe9a8;}
+  .reset-link{font-size:12px; color:var(--body-text-soft); background:none; border:none; cursor:pointer; text-decoration:underline; text-underline-offset:2px;}
+  .reset-link:hover{color:var(--red);}
+
+  .notes-editor{
+    margin-top:14px; background:var(--panel-alt); border:1px solid rgba(242,194,48,0.35);
+    border-radius:10px; padding:14px;
+  }
+  .notes-editor label{display:block; font-size:12px; font-weight:600; color:var(--yellow); margin-bottom:5px; text-transform:uppercase; letter-spacing:.04em;}
+  .notes-editor textarea{
+    width:100%; min-height:60px; resize:vertical; margin-bottom:12px;
+    background:var(--ink); border:1px solid var(--hairline); border-radius:8px; color:var(--heading);
+    font-family:'Inter'; font-size:13.5px; padding:9px 11px;
+  }
+  .notes-editor textarea:last-of-type{margin-bottom:12px;}
+  .notes-editor .editor-actions{display:flex; gap:8px; justify-content:flex-end;}
+
+  .notes-display{
+    margin-top:14px; background:rgba(242,194,48,0.06); border:1px solid rgba(242,194,48,0.3);
+    border-radius:10px; padding:12px 14px; font-size:13px;
+  }
+  .notes-display .nd-row{margin-bottom:8px;}
+  .notes-display .nd-row:last-child{margin-bottom:0;}
+  .notes-display .nd-label{font-weight:700; color:var(--yellow); font-size:11.5px; text-transform:uppercase; letter-spacing:.04em; display:block; margin-bottom:2px;}
+  .notes-display .nd-val{color:var(--body-text); white-space:pre-wrap;}
+  .notes-display .nd-edit{font-size:12px; color:var(--brass-light); cursor:pointer; background:none; border:none; text-decoration:underline; padding:0; margin-top:6px;}
+
+  /* ---------- TOASTS ---------- */
+  #toast-stack{
+    position:fixed; top:16px; right:16px; z-index:999; display:flex; flex-direction:column; gap:10px;
+    max-width:min(360px, calc(100vw - 32px));
+  }
+  .toast{
+    background:var(--panel); border:1px solid var(--hairline-strong); border-left:4px solid var(--yellow);
+    border-radius:10px; padding:12px 14px; font-size:13px; color:var(--heading); box-shadow:var(--shadow);
+    animation:toastIn .25s ease both;
+  }
+  .toast.critical{border-left-color:var(--red);}
+  @keyframes toastIn{from{opacity:0; transform:translateX(12px);} to{opacity:1; transform:translateX(0);}}
+  .toast.leaving{animation:toastOut .25s ease both;}
+  @keyframes toastOut{to{opacity:0; transform:translateX(12px);}}
+
+  /* ---------- HISTORY ---------- */
+  details.history{
+    margin-top:26px; border:1px solid var(--hairline); border-radius:var(--radius); background:var(--panel);
+  }
+  details.history summary{cursor:pointer; list-style:none; padding:14px 18px; font-weight:600; color:var(--heading); font-size:14px; display:flex; justify-content:space-between;}
+  details.history summary::-webkit-details-marker{display:none;}
+  details.history summary::after{content:'+'; font-family:'IBM Plex Mono'; color:var(--brass-light);}
+  details.history[open] summary::after{content:'–';}
+  .history-list{padding:0 18px 16px; font-size:13px; color:var(--body-text-soft);}
+  .history-item{padding:8px 0; border-top:1px solid var(--hairline);}
+  .history-item .h-time{font-family:'IBM Plex Mono'; font-size:11px; color:var(--brass-light); display:block; margin-bottom:2px;}
+
+  .empty-state{
+    text-align:center; padding:40px 20px; color:var(--body-text-soft); font-size:14px;
+    border:1px dashed var(--hairline-strong); border-radius:var(--radius);
+  }
+
+  footer.page-footer{
+    margin-top:40px; padding-top:18px; border-top:1px solid var(--hairline);
+    font-size:12px; color:var(--body-text-soft); text-align:center;
+  }
+  footer.page-footer p{margin:4px 0;}
+
+  @media (max-width:560px){
+    .wrap{padding:20px 14px 60px;}
+    .task{padding:16px 16px 16px 20px;}
+    .task-footer{flex-direction:column; align-items:stretch;}
+    .footer-actions{width:100%;}
+    .action-btn{flex:1; justify-content:center;}
+  }
+</style>
+</head>
+<body>
+
+<div id="toast-stack" aria-live="polite"></div>
+
+<div class="wrap">
+
+  <header class="top">
+    <img class="logo" src="https://scontent.cdninstagram.com/v/t51.82787-19/736539951_18110402990319095_8309031530893823098_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=111&ccb=7-5&_nc_sid=f7ccc5&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=VEwzbor0PmIQ7kNvwEa3_JX&_nc_oc=AdrndSP9WCH18rMgshUQIURyhqM0PYLphOibwyLh_67sJa3SO_wxWM-NZGXqvdli-S4&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=uex_rqUoNA3_uTa4wIgJDQ&_nc_ss=7aa8c&oh=00_AQGtjVszPiaNoD4fieMeQ6NqDlkuYEhvWvmeuMzO8Z4OQg&oe=6A724C1A" alt="Logo PKKMB">
+    <div class="titles">
+      <span class="eyebrow">Vidya Yudha · PKKMB FEB UPNVJ 2026</span>
+      <h1>Pusat Kendali Tugas PKKMB</h1>
+      <p>Semua tugas, tenggat, dan ketentuannya — dalam satu tempat, berurutan sesuai deadline.</p>
+    </div>
+  </header>
+
+  <section class="progress-card">
+    <div class="progress-top">
+      <h2>Progres Keseluruhan</h2>
+      <span class="progress-pct" id="progressPct">0%</span>
+    </div>
+    <div class="ribbon-track">
+      <div class="ribbon-fill" id="ribbonFill" style="width:0%"></div>
+      <div class="ribbon-medal" id="ribbonMedal" style="left:0%">0%</div>
+    </div>
+    <div class="stat-row" id="statRow"></div>
+  </section>
+
+  <div class="filters" id="filterRow">
+    <button class="filter-btn active" data-filter="semua">Semua</button>
+    <button class="filter-btn" data-filter="belum">Belum</button>
+    <button class="filter-btn" data-filter="setengah">Sedang Dikerjakan</button>
+    <button class="filter-btn" data-filter="selesai">Selesai</button>
+  </div>
+
+  <div class="banner" id="notifBanner" style="display:none;">
+    <div class="txt">🔔 <strong>Aktifkan notifikasi</strong> supaya kamu diingatkan otomatis saat H-1 dan H-1 jam sebelum tenggat tiap tugas. Notifikasi hanya berjalan selagi halaman ini terbuka di browser.</div>
+    <div class="actions">
+      <button class="btn btn-brass" id="btnEnableNotif">Aktifkan Notifikasi</button>
+      <button class="btn btn-ghost" id="btnDismissBanner">Nanti Saja</button>
+    </div>
+  </div>
+
+  <details class="shortcut">
+    <summary>📌 Buat Shortcut Web Ini di Laptop</summary>
+    <div class="shortcut-body">
+      <p>Supaya lebih gampang dibuka tiap hari, jadikan halaman ini seperti aplikasi tersendiri di laptop kamu:</p>
+      <h4>Google Chrome</h4>
+      <ol>
+        <li>Buka file <code>list-tugas-pkkmb-feb.upnvj.html</code> ini di Chrome.</li>
+        <li>Klik ikon titik tiga (⋮) di pojok kanan atas → <strong>Cast, save, and share</strong> → <strong>Create shortcut...</strong> (atau <em>Alat Lainnya → Buat Pintasan...</em>).</li>
+        <li>Centang <strong>"Open as window"</strong>, lalu klik <strong>Buat/Create</strong>.</li>
+      </ol>
+      <h4>Microsoft Edge</h4>
+      <ol>
+        <li>Buka file ini di Edge, klik ikon titik tiga (⋯).</li>
+        <li>Pilih <strong>Apps → Install this site as an app</strong>, lalu ikuti instruksinya.</li>
+      </ol>
+      <p style="margin-top:10px;">Shortcut akan otomatis memakai foto profil di atas sebagai ikonnya. Progresmu tersimpan di browser tempat file ini dibuka (localStorage) — jadi selalu buka lewat shortcut/browser yang sama ya.</p>
+    </div>
+  </details>
+
+  <div class="task-list" id="taskList"></div>
+
+  <details class="history">
+    <summary>🕓 Riwayat Notifikasi</summary>
+    <div class="history-list" id="historyList"></div>
+  </details>
+
+  <footer class="page-footer">
+    <p>Disusun berdasarkan Booklet PKKMB FEB UPNVJ 2026. Progres, catatan, dan status tersimpan otomatis di perangkat ini.</p>
+    <p>Semangat, Sobat Vidu — Hari Ini Berjuang, Esok Gemilang! 🎓</p>
+  </footer>
+
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  var LOGO_URL = "https://scontent.cdninstagram.com/v/t51.82787-19/736539951_18110402990319095_8309031530893823098_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=111&ccb=7-5&_nc_sid=f7ccc5&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=VEwzbor0PmIQ7kNvwEa3_JX&_nc_oc=AdrndSP9WCH18rMgshUQIURyhqM0PYLphOibwyLh_67sJa3SO_wxWM-NZGXqvdli-S4&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=uex_rqUoNA3_uTa4wIgJDQ&_nc_ss=7aa8c&oh=00_AQGtjVszPiaNoD4fieMeQ6NqDlkuYEhvWvmeuMzO8Z4OQg&oe=6A724C1A";
+
+  var STORAGE_KEY = "pkkmb_feb_upnvj_2026_tasks_v1";
+  var HISTORY_KEY = "pkkmb_feb_upnvj_2026_history_v1";
+  var BANNER_KEY = "pkkmb_feb_upnvj_2026_banner_dismissed_v1";
+
+  // ---------------- TASK DATA (sumber: Booklet PKKMB FEB UPNVJ 2026) ----------------
+  var TASKS = [
+    {
+      id:"twibbon",
+      title:"Unggah Twibbon PKKMB FEB UPNVJ 2026",
+      category:"Individu",
+      channel:"Instagram Feed",
+      deadline:"2026-08-05T23:59:00+07:00",
+      summary:"Twibbon wajib diunggah sebagai salah satu syarat awal untuk mengikuti rangkaian kegiatan PKKMB.",
+      rules:[
+        "Diunggah pada akun Instagram pribadi (akun utama / <em>first account</em>) masing-masing peserta.",
+        "Akun Instagram tidak boleh diatur menjadi <strong>private</strong> selama pelaksanaan PKKMB FEB UPNVJ 2026.",
+        "Foto yang digunakan berpakaian sopan dan rapi, wajah terlihat jelas (tidak tertutup masker, kacamata hitam, atau objek lain), serta tidak mengandung unsur pornografi, SARA, maupun konten negatif lainnya.",
+        "Wajib tag/mention akun Instagram <code>@pkkmb_febupnvj</code> serta akun Instagram mentor kelompok masing-masing.",
+        "Gunakan caption sesuai template pada tautan di bawah.",
+        "Gunakan bingkai Twibbon sesuai tautan di bawah.",
+        "Kumpulkan tautan dan tangkapan layar (screenshot) bukti unggahan pada notes grup LINE yang telah disediakan."
+      ],
+      links:[
+        {label:"Caption Twibbon", url:"https://docs.google.com/document/d/1TswSU-zFAiCYZKR7gISmM2I-tS4leTun1-nsANrXMQA/edit?tab=t.0"},
+        {label:"Bingkai Twibbon", url:"https://drive.google.com/drive/folders/17J16pE5mnLl7LY9-ptQsP7ened3x4_6X?usp=drive_link"}
+      ]
+    },
+    {
+      id:"nametag",
+      title:"Name Tag",
+      category:"Individu",
+      channel:"Album Grup LINE",
+      deadline:"2026-08-07T23:59:00+07:00",
+      summary:"Name Tag dibuat dari template Canva, dicetak, dilaminating, dan dikaitkan dengan tali pita sesuai warna program studi.",
+      rules:[
+        "Gunakan template Name Tag dari Canva pada tautan di bawah. Tautan bersifat <strong>View Only</strong>, jadi wajib disalin dulu lewat menu <strong>File → Make a Copy</strong> sebelum diisi.",
+        "Foto yang digunakan adalah foto formal ukuran 3×4, wajah terlihat jelas, dan bukan foto selfie.",
+        "Lengkapi data pada template: foto 3×4 dengan latar belakang polos (warna bebas), nama lengkap, nama kelompok, dan 1 (satu) fun fact tentang diri peserta.",
+        "Cek contoh foto yang diperbolehkan dan tidak diperbolehkan pada halaman ilustrasi di booklet asli sebelum submit.",
+        "Name Tag dicetak menggunakan kertas ukuran A4, dipotong sesuai bentuk template, dan wajib dilaminating.",
+        "Gunakan tali pita berukuran 1 inci (±2,5 cm) sebagai pengait Name Tag, dengan warna sesuai program studi (lihat tabel).",
+        "Referensi pembelian tali pita tersedia pada tautan di bawah.",
+        "Kumpulkan foto Name Tag melalui Album grup LINE."
+      ],
+      extraHTML:'<table class="ribbon-table"><thead><tr><th>Program Studi</th><th>Warna Tali Pita</th></tr></thead><tbody>'
+        +'<tr><td>Ekonomi Pembangunan</td><td>Dark Chocolate (032)</td></tr>'
+        +'<tr><td>Ekonomi Syariah</td><td>Red (026)</td></tr>'
+        +'<tr><td>Manajemen</td><td>Orchid Pink (004)</td></tr>'
+        +'<tr><td>Akuntansi</td><td>Turquoise (054)</td></tr>'
+        +'<tr><td>D3 Akuntansi</td><td>Royal Purple (035)</td></tr>'
+        +'<tr><td>D3 Perbankan Keuangan</td><td>Yellow (132)</td></tr>'
+        +'</tbody></table>',
+      links:[
+        {label:"Template Name Tag (Canva)", url:"https://canva.link/o4t5gdgtew8wco8"},
+        {label:"Referensi Beli Tali Pita", url:"https://id.shp.ee/ngjBEkz2"}
+      ]
+    },
+    {
+      id:"bmc",
+      title:"Business Model Canvas (BMC) & Video Presentasi",
+      category:"Kelompok",
+      channel:"Google Drive",
+      deadline:"2026-08-07T23:59:00+07:00",
+      summary:"Setiap kelompok merancang 1 (satu) ide bisnis berupa produk atau jasa yang inovatif dan menuangkannya dalam bentuk Business Model Canvas (BMC), lalu mempresentasikannya lewat video.",
+      sections:[
+        {
+          heading:"Ketentuan Penyusunan BMC",
+          items:[
+            "Bagian judul (di bagian atas BMC) memuat: nama produk/jasa, logo produk/jasa, dan nama kelompok.",
+            "BMC wajib memuat <strong>9 komponen</strong>: Customer Segments, Value Propositions, Channels, Customer Relationships, Revenue Streams, Key Resources, Key Activities, Key Partnerships, dan Cost Structure.",
+            "Disusun dalam 1 (satu) halaman, dibuat semenarik, sekreatif, dan serapi mungkin.",
+            "Boleh menggunakan ilustrasi, ikon, diagram, atau elemen visual lain yang mendukung isi BMC.",
+            "Seluruh informasi harus tersusun secara sistematis dan mudah dibaca."
+          ]
+        },
+        {
+          heading:"Ketentuan Video Presentasi",
+          items:[
+            "Setiap kelompok wajib menunjuk 9 (sembilan) anggota sebagai penyaji.",
+            "Presentasi dilakukan secara langsung lewat Zoom (wajib direkam), <strong>atau</strong> presentasi individu digabung menjadi 1 video kelompok, dengan tampilan BMC di sisi kiri dan wajah penyaji di sisi kanan.",
+            "Seluruh anggota yang ditunjuk wajib berpartisipasi sebagai penyaji, dan mengenakan pakaian yang rapi dan sopan.",
+            "Durasi video minimal 5 menit dan maksimal 7 menit, dengan kualitas audio yang jelas.",
+            "Materi harus sesuai dengan BMC yang telah disusun — dibuka dengan latar belakang pemilihan produk/jasa, lalu fokus menjelaskan tiap komponen BMC."
+          ]
+        }
+      ],
+      rules:[
+        "File BMC dan video presentasi dikumpulkan melalui tautan Google Drive yang tersedia pada notes grup LINE masing-masing kelompok."
+      ],
+      links:[]
+    },
+    {
+      id:"infografis",
+      title:'Infografis "The Transition Phase"',
+      category:"Individu",
+      channel:"Instagram Feed",
+      deadline:"2026-08-09T23:59:00+07:00",
+      deadlineNote:"paling lambat",
+      summary:"Infografis individu bertema The Transition Phase yang menggambarkan proses transisi dari siswa menuju mahasiswa, membahas minimal 1 aspek perubahan/persiapan: rutinitas baru sebagai mahasiswa, kemampuan beradaptasi, manajemen waktu, pengelolaan kebutuhan & tanggung jawab, pengembangan diri, atau pembentukan kebiasaan yang lebih baik.",
+      rules:[
+        "Dibuat secara individu, disampaikan dengan gaya yang menarik, informatif, dan mudah dipahami oleh Gen-Z.",
+        "Tidak mengandung unsur SARA, kekerasan, hoaks, maupun konten negatif lainnya.",
+        "Desain tidak boleh menggunakan template secara penuh (100%) — tunjukkan kreativitas dan sentuhan pribadi.",
+        "Rasio desain 4:5 (portrait), misalnya <code>1080 × 1350 px</code> (ukuran post Instagram).",
+        "Wajib mencantumkan Logo UPNVJ, Logo FEB, dan Logo PKKMB di pojok kiri atas (unduh pada tautan di bawah).",
+        "Diunggah ke akun Instagram pribadi masing-masing.",
+        "Gunakan caption sesuai template pada tautan di bawah.",
+        "Tag/mention akun <code>@pkkmb_febupnvj</code> dan akun Instagram mentor kelompok masing-masing.",
+        "Kumpulkan tautan dan screenshot bukti unggahan pada notes grup LINE yang telah disediakan."
+      ],
+      hashtags:["#PKKMBFEBUPNVJ2026","#VidyaYudha","#SobatVidu","#HariIniBerjuangEsokGemilang!","#TheTransitionPhase"],
+      links:[
+        {label:"Logo UPNVJ / FEB / PKKMB", url:"https://drive.google.com/drive/folders/1pprFd_eoKpck1v2EPNG2W4DYQ8NtPnA2?usp=sharing"},
+        {label:"Caption The Transition Phase", url:"https://docs.google.com/document/d/1cJSz2RKjX3u--0NcmSiD2YWcLFHE9fzQkCzCCiVhjyo/edit?usp=sharing"}
+      ]
+    },
+    {
+      id:"video-ormawa",
+      title:"Video POV: Matchmaking My Passion with Ormawa/KSM",
+      category:"Individu",
+      channel:"Instagram Reels",
+      deadline:"2026-08-09T23:59:00+07:00",
+      summary:'Video kreatif dengan konsep POV: Matchmaking My Passion with Ormawa/KSM, tema "Finding My Perfect Match di Kampus" — memperkenalkan 1 Ormawa atau KSM di FEB UPNVJ yang paling sesuai dengan minat, bakat, atau potensi diri.',
+      rules:[
+        "Isi video meliputi: perkenalan diri (nama, program studi, kelompok PKKMB), cerita singkat tentang passion/hobi/keterampilan yang ingin dikembangkan, penjelasan 1 (satu) Ormawa/KSM pilihan (nama, fungsi, kegiatan utama, alasan cocok), dan penutup berupa ajakan untuk aktif berorganisasi.",
+        "Durasi video 1–2 menit, rasio 9:16 (portrait), menggunakan bahasa Indonesia.",
+        "Gaya video kreatif, komunikatif, dan sesuai karakteristik Gen-Z.",
+        "Tambahkan frame penugasan pada video (tautan di bawah).",
+        "Video harus orisinal, menggunakan footage dan narasi sendiri, serta bebas dari unsur SARA, kekerasan, pornografi, hoaks, maupun ujaran kebencian.",
+        "Diunggah ke Instagram Reels pada akun pribadi masing-masing, dengan caption sesuai template pada tautan di bawah.",
+        "Wajib tag/mention akun <code>@pkkmb_febupnvj</code>, akun Instagram mentor kelompok, serta 3 (tiga) teman satu kelompok.",
+        "Kumpulkan tautan dan screenshot bukti unggahan pada notes grup LINE yang telah disediakan.",
+        "Info seputar Ormawa dan KSM dapat dicek di akun Instagram <code>@pkkmb_febupnvj</code>."
+      ],
+      sections:[
+        {
+          heading:"Mekanisme Pembuatan Video",
+          items:[
+            "Setelah pengambilan almamater dan sesi foto KTM sesuai jadwal, mahasiswa baru berkumpul per program studi untuk mengikuti kegiatan Jelajah Fakultas.",
+            "Jika memilih <strong>Ormawa</strong>: wajib mengambil foto dan footage di depan ruangan Ormawa pilihan (boleh selfie atau difoto orang lain).",
+            "Jika memilih <strong>KSM</strong>: tidak wajib foto di depan ruangan, namun wajib mencantumkan logo KSM pilihan di dalam video (unduh pada tautan di bawah).",
+            "Setelah itu, lanjutkan proses perekaman video yang menjelaskan alasan mengapa Ormawa/KSM tersebut menjadi wadah yang sesuai untuk berkembang."
+          ]
+        }
+      ],
+      links:[
+        {label:"Frame Match Making Ormawa/KSM", url:"https://drive.google.com/file/d/1CCuLj4NmOwpLyPPXkECs37nxujQMOfph/view?usp=drivesdk"},
+        {label:"Caption Match Making My Passion", url:"https://docs.google.com/document/d/12CupYZqvH_Mk3a_eHp_CCgU_lpSl_31FiV4OuS7LBzw/edit?tab=t.0"},
+        {label:"Logo KSM", url:"https://drive.google.com/drive/folders/1pprFd_eoKpck1v2EPNG2W4DYQ8NtPnA2?usp=sharing"}
+      ]
+    },
+    {
+      id:"levela",
+      title:"Modul Literasi Finansial — Aplikasi Levela",
+      category:"Individu",
+      channel:"Aplikasi / Website Levela",
+      deadline:"2026-08-09T23:59:00+07:00",
+      summary:"Menyelesaikan seluruh modul pembelajaran finansial pada aplikasi Levela untuk meningkatkan pemahaman literasi keuangan dan membangun kebiasaan finansial yang baik sejak awal perkuliahan.",
+      rules:[
+        "Registrasi akun pada aplikasi atau website Levela (tautan di bawah).",
+        "Setelah registrasi berhasil, aktifkan akun menggunakan Kode Afiliasi: <code>LEVELAXRG</code>.",
+        "Selesaikan seluruh modul pembelajaran beserta kuis yang tersedia pada aplikasi Levela.",
+        "Setelah seluruh modul selesai dikerjakan, sertifikat penyelesaian (<em>Certificate of Completion</em>) akan dikirim otomatis melalui email yang terdaftar.",
+        "Kumpulkan sertifikat penyelesaian modul dalam format PDF melalui Google Drive yang tersedia pada notes grup LINE masing-masing kelompok.",
+        "Beri nama file dengan format: <code>Nama Lengkap_Kelompok</code>."
+      ],
+      links:[
+        {label:"Website Levela", url:"https://levela.app/"},
+        {label:"Download di App Store", url:"https://play.google.com/store/apps/details?id=com.digitaldreamworks.levela&pcampaignid=web_share&pli=1"},
+        {label:"Download di Play Store", url:"https://play.google.com/store/apps/details?id=com.digitaldreamworks.levela&pcampaignid=web_share"},
+        {label:"Booklet Panduan Levela", url:"https://drive.google.com/file/d/1WCWkXSc_EgTnMAezOvTRMWYcjZQKiw5f/view?usp=sharing"}
+      ]
+    },
+    {
+      id:"surat-pernyataan",
+      title:"Surat Pernyataan Peserta PKKMB",
+      category:"Individu",
+      channel:"Google Drive",
+      deadline:"2026-08-10T23:59:00+07:00",
+      summary:"Setiap peserta wajib mengisi Surat Pernyataan Peserta PKKMB FEB UPNVJ 2026 sebagai bentuk komitmen untuk mematuhi seluruh ketentuan dan tata tertib selama pelaksanaan PKKMB.",
+      note:"Surat ini disebutkan dalam booklet sebagai syarat komitmen awal sebelum mengikuti seluruh rangkaian PKKMB — sebaiknya diselesaikan lebih awal, meskipun tenggat resmi pengumpulannya tertulis seperti di bawah ini.",
+      rules:[
+        "Isi Surat Pernyataan menggunakan template resmi pada tautan di bawah.",
+        "Tanda tangani surat di atas materai Rp10.000.",
+        "Surat yang telah diisi dan ditandatangani wajib dikumpulkan dalam bentuk soft file (PDF).",
+        "Dikumpulkan melalui Google Drive yang akan dibagikan oleh mentor kelompok masing-masing."
+      ],
+      links:[
+        {label:"Template Surat Pernyataan", url:"https://docs.google.com/document/d/1ICL3om0l5iVdK2rVZfSdFJo5bABerbi9ywxoYqe_STY/edit?usp=drivesdk"}
+      ]
+    },
+    {
+      id:"resume-hari1",
+      title:"Resume Hari Pertama",
+      category:"Individu",
+      channel:"Google Drive",
+      deadline:"2026-08-12T23:59:00+07:00",
+      summary:"Resume tulisan tangan mengenai materi yang disampaikan selama pelaksanaan PKKMB pada Hari Pertama.",
+      rules:[
+        "Wajib mencantumkan nama, program studi, serta judul resume pada setiap lembar resume.",
+        "Resume ditulis tangan menggunakan pulpen. Tinta berwarna diperbolehkan selama warna hitam tetap dominan; alat tulis selain pulpen tidak diperbolehkan.",
+        "Ditulis pada kertas ukuran B5 sebanyak 1 (satu) lembar bolak-balik (2 halaman). Jika menggunakan kertas A5, resume ditulis sebanyak 3 halaman (1 lembar bolak-balik + 1 halaman pada lembar berikutnya).",
+        "Dikumpulkan dalam bentuk 1 (satu) file PDF (hasil scan atau foto yang jelas).",
+        "Format nama file: <code>Nama Lengkap_Kelompok_Hari Ke-1</code>.",
+        "Dikumpulkan melalui Google Drive yang dibagikan oleh mentor kelompok."
+      ],
+      links:[]
+    },
+    {
+      id:"resume-hari2",
+      title:"Resume Hari Kedua",
+      category:"Individu",
+      channel:"Google Drive",
+      deadline:"2026-08-13T23:59:00+07:00",
+      summary:"Resume tulisan tangan mengenai materi yang disampaikan selama pelaksanaan PKKMB pada Hari Kedua.",
+      rules:[
+        "Wajib mencantumkan nama, program studi, serta judul resume pada setiap lembar resume.",
+        "Resume ditulis tangan menggunakan pulpen. Tinta berwarna diperbolehkan selama warna hitam tetap dominan; alat tulis selain pulpen tidak diperbolehkan.",
+        "Ditulis pada kertas ukuran B5 sebanyak 1 (satu) lembar bolak-balik (2 halaman). Jika menggunakan kertas A5, resume ditulis sebanyak 3 halaman (1 lembar bolak-balik + 1 halaman pada lembar berikutnya).",
+        "Dikumpulkan dalam bentuk 1 (satu) file PDF (hasil scan atau foto yang jelas).",
+        "Format nama file: <code>Nama Lengkap_Kelompok_Hari Ke-2</code>.",
+        "Dikumpulkan melalui Google Drive yang dibagikan oleh mentor kelompok."
+      ],
+      links:[]
+    },
+    {
+      id:"jejak-vidya-yudha",
+      title:'Video "Jejak Vidya Yudha"',
+      category:"Individu",
+      channel:"TikTok",
+      deadline:"2026-08-14T23:59:00+07:00",
+      summary:"Video pendek yang mendokumentasikan perjalanan dan pengalaman pribadi selama mengikuti rangkaian PKKMB, sekaligus menyisipkan 1 insight atau fakta seputar ekonomi dan bisnis.",
+      rules:[
+        "Sertakan footage dari sesi mentoring offline kelompok (bonding, diskusi, atau aktivitas lainnya) sebagai bagian dari video.",
+        "Isi video wajib memuat: footage perjalanan pribadi selama PKKMB (konsep dibebaskan), dokumentasi sesi mentoring offline, serta dokumentasi Hari Pertama & Hari Kedua PKKMB — dan pada dokumentasi kedua hari tersebut wajib memperlihatkan kemasan Oronamin C yang dibawa secara jelas.",
+        "Sisipkan 1 (satu) insight atau fakta seputar ekonomi dan bisnis yang dipelajari atau ditemukan selama PKKMB.",
+        "Durasi video 1–3 menit, format vertikal maupun horizontal, resolusi minimal 720p, menggunakan bahasa Indonesia.",
+        "Konsep video dibebaskan — boleh voice over, subtitle, narasi, vlog, cinematic, atau konsep kreatif lainnya, selama isi tetap sesuai ketentuan.",
+        "Tambahkan frame penugasan pada video (tautan di bawah).",
+        "Gunakan caption sesuai template pada tautan di bawah.",
+        "Diunggah pada akun TikTok pribadi masing-masing, wajib mention <code>@pkkmbfebupnvj</code>, akun TikTok mentor kelompok, serta akun TikTok <code>@oronaminc.id</code>.",
+        "Kumpulkan tautan dan screenshot bukti unggahan melalui notes grup LINE yang telah disediakan."
+      ],
+      links:[
+        {label:"Caption Video Jejak Vidya Yudha", url:"https://docs.google.com/document/d/1_GA2CC2ue8i3QKVsBYtnXFod-hmj4kBi0xm5XvLk0LU/edit?usp=sharing"},
+        {label:"Frame Jejak Vidya Yudha", url:"https://drive.google.com/file/d/1ftGCzA0fRF1uofYefpVElbLZsbpgwESp/view?usp=drivesdk"}
+      ]
+    }
+  ];
+
+  // sort by deadline ascending (defensive, data already in order)
+  TASKS.sort(function(a,b){ return new Date(a.deadline) - new Date(b.deadline); });
+
+  // ---------------- STATE ----------------
+  function loadState(){
+    try{
+      var raw = localStorage.getItem(STORAGE_KEY);
+      return raw ? JSON.parse(raw) : {};
+    }catch(e){ return {}; }
+  }
+  function saveState(state){
+    try{ localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); }
+    catch(e){ console.error("Gagal menyimpan progres:", e); }
+  }
+  function defaultTaskState(){
+    return { status:"belum", notes:{done:"", todo:""}, flags:{h24:false,h1:false,overdue:false} };
+  }
+  var state = loadState();
+  TASKS.forEach(function(t){
+    if(!state[t.id]) state[t.id] = defaultTaskState();
+    if(!state[t.id].flags) state[t.id].flags = {h24:false,h1:false,overdue:false};
+    if(!state[t.id].notes) state[t.id].notes = {done:"",todo:""};
+  });
+  saveState(state);
+
+  function loadHistory(){
+    try{ var raw = localStorage.getItem(HISTORY_KEY); return raw ? JSON.parse(raw) : []; }
+    catch(e){ return []; }
+  }
+  function saveHistory(h){
+    try{ localStorage.setItem(HISTORY_KEY, JSON.stringify(h.slice(0,30))); }catch(e){}
+  }
+  var history = loadHistory();
+
+  // ---------------- HELPERS ----------------
+  function escapeHtml(str){
+    return String(str).replace(/[&<>"']/g, function(c){
+      return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];
+    });
+  }
+  var DAY_NAMES = ["Minggu","Senin","Selasa","Rabu","Kamis","Jumat","Sabtu"];
+  var MONTH_NAMES = ["Januari","Februari","Maret","April","Mei","Juni","Juli","Agustus","September","Oktober","November","Desember"];
+  function formatDeadline(isoStr){
+    // Parse the fixed WIB wall-clock components directly from the ISO string
+    // instead of using local Date getters, so the displayed time never shifts
+    // based on the viewer's own system timezone.
+    var m = isoStr.match(/^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})/);
+    var year = +m[1], monthIdx = +m[2]-1, date = +m[3], hh = m[4], mm = m[5];
+    var dow = new Date(Date.UTC(year, monthIdx, date)).getUTCDay();
+    var day = DAY_NAMES[dow];
+    var month = MONTH_NAMES[monthIdx];
+    return day+", "+date+" "+month+" "+year+" · "+hh+"."+mm+" WIB";
+  }
+  function urgencyInfo(deadlineDate, status){
+    var now = new Date();
+    var diff = deadlineDate - now;
+    if(status === "selesai"){
+      return {label:"Selesai", cls:"normal"};
+    }
+    if(diff <= 0){
+      return {label:"Lewat tenggat", cls:"critical"};
+    }
+    var hours = diff/3600000;
+    if(hours <= 1){
+      return {label:"< 1 jam lagi", cls:"critical"};
+    }
+    if(hours <= 24){
+      return {label:"H-1 · "+Math.ceil(hours)+" jam lagi", cls:"critical"};
+    }
+    if(hours <= 72){
+      var d1 = Math.ceil(hours/24);
+      return {label:"H-"+d1, cls:"soon"};
+    }
+    var days = Math.ceil(hours/24);
+    return {label:"H-"+days, cls:"normal"};
+  }
+
+  // ---------------- RENDER ----------------
+  var currentFilter = "semua";
+  var openNotesEditor = {};
+
+  function computeStats(){
+    var counts = {belum:0, setengah:0, selesai:0};
+    var weightSum = 0;
+    TASKS.forEach(function(t){
+      var s = state[t.id].status;
+      counts[s]++;
+      weightSum += (s==="selesai" ? 1 : s==="setengah" ? 0.5 : 0);
+    });
+    var pct = Math.round((weightSum / TASKS.length) * 100);
+    return {counts:counts, pct:pct};
+  }
+
+  function renderProgress(){
+    var stats = computeStats();
+    document.getElementById("progressPct").textContent = stats.pct + "%";
+    document.getElementById("ribbonFill").style.width = stats.pct + "%";
+    var medal = document.getElementById("ribbonMedal");
+    var clampedPct = Math.min(97, Math.max(3, stats.pct));
+    medal.style.left = clampedPct + "%";
+    medal.textContent = stats.pct + "%";
+    var statRow = document.getElementById("statRow");
+    statRow.innerHTML =
+      '<span class="stat-chip"><span class="dot belum"></span>'+stats.counts.belum+' Belum</span>'+
+      '<span class="stat-chip"><span class="dot setengah"></span>'+stats.counts.setengah+' Sedang Dikerjakan</span>'+
+      '<span class="stat-chip"><span class="dot selesai"></span>'+stats.counts.selesai+' Selesai</span>'+
+      '<span class="stat-chip">'+TASKS.length+' Total Tugas</span>';
+  }
+
+  function taskCardHTML(task){
+    var s = state[task.id];
+    var deadlineDate = new Date(task.deadline);
+    var urg = urgencyInfo(deadlineDate, s.status);
+    var isEditingNotes = !!openNotesEditor[task.id];
+
+    var html = '';
+    html += '<article class="task status-'+s.status+' '+(urg.cls==='critical' && s.status!=='selesai' ? 'urgent' : '')+'" data-id="'+task.id+'">';
+
+    html += '<div class="task-head"><div class="task-head-left">';
+    html += '<div class="task-num">'+String(task._num).padStart(2,"0")+'</div>';
+    html += '<div class="task-title-block"><h3>'+escapeHtml(task.title)+'</h3>';
+    html += '<div class="meta-row">';
+    html += '<span class="chip cat">'+escapeHtml(task.category)+'</span>';
+    html += '<span class="chip">'+escapeHtml(task.channel)+'</span>';
+    if(s.status !== "selesai"){
+      html += '<span class="chip urgency '+urg.cls+'">'+urg.label+'</span>';
+    }
+    html += '<span class="chip status-badge '+s.status+'">'+(s.status==="belum"?"Belum Dikerjakan":s.status==="setengah"?"Sedang Dikerjakan":"Selesai")+'</span>';
+    html += '</div></div></div></div>';
+
+    html += '<div class="deadline-line"><span class="lbl">Tenggat:</span> '+formatDeadline(task.deadline)+(task.deadlineNote?' <span class="lbl">('+task.deadlineNote+')</span>':'')+'</div>';
+
+    if(task.note){
+      html += '<div class="task-note">ℹ️ '+task.note+'</div>';
+    }
+
+    html += '<div class="task-body">';
+    html += '<p class="summary-txt">'+task.summary+'</p>';
+
+    if(task.rules && task.rules.length){
+      html += '<div class="section-heading">Ketentuan</div><ul class="rules">';
+      task.rules.forEach(function(r){ html += '<li>'+r+'</li>'; });
+      html += '</ul>';
+    }
+
+    if(task.sections){
+      task.sections.forEach(function(sec){
+        html += '<div class="section-heading">'+escapeHtml(sec.heading)+'</div><ul class="rules">';
+        sec.items.forEach(function(r){ html += '<li>'+r+'</li>'; });
+        html += '</ul>';
+      });
+    }
+
+    if(task.extraHTML){
+      html += task.extraHTML;
+    }
+
+    if(task.hashtags){
+      html += '<div class="hashtags">';
+      task.hashtags.forEach(function(h){ html += '<span>'+escapeHtml(h)+'</span>'; });
+      html += '</div>';
+    }
+
+    if(task.links && task.links.length){
+      html += '<div class="link-row">';
+      task.links.forEach(function(l){
+        html += '<a class="link-pill" href="'+encodeURI(l.url)+'" target="_blank" rel="noopener noreferrer">'+escapeHtml(l.label)+' <span class="arrow">↗</span></a>';
+      });
+      html += '</div>';
+    }
+
+    html += '</div>'; // task-body
+
+    // notes display or editor
+    if(isEditingNotes){
+      html += '<div class="notes-editor">';
+      html += '<label>Sudah dikerjakan apa saja?</label><textarea data-field="done" placeholder="Contoh: sudah bikin desain infografis, belum upload...">'+escapeHtml(s.notes.done||"")+'</textarea>';
+      html += '<label>Belum dikerjakan apa saja?</label><textarea data-field="todo" placeholder="Contoh: belum bikin caption dan belum tag mentor">'+escapeHtml(s.notes.todo||"")+'</textarea>';
+      html += '<div class="editor-actions"><button class="btn btn-ghost" data-action="cancel-notes">Batal</button><button class="btn btn-brass" data-action="save-notes">Simpan Catatan</button></div>';
+      html += '</div>';
+    } else if(s.status === "setengah"){
+      html += '<div class="notes-display">';
+      html += '<div class="nd-row"><span class="nd-label">Sudah dikerjakan</span><span class="nd-val">'+(s.notes.done ? escapeHtml(s.notes.done) : '<em>(belum diisi)</em>')+'</span></div>';
+      html += '<div class="nd-row"><span class="nd-label">Belum dikerjakan</span><span class="nd-val">'+(s.notes.todo ? escapeHtml(s.notes.todo) : '<em>(belum diisi)</em>')+'</span></div>';
+      html += '<button class="nd-edit" data-action="edit-notes">Edit catatan</button>';
+      html += '</div>';
+    }
+
+    html += '<div class="task-footer">';
+    html += '<div class="footer-actions">';
+    html += '<button class="action-btn done-btn '+(s.status==="selesai"?"is-active":"")+'" data-action="toggle-done">'+(s.status==="selesai"?"✓ Selesai":"☐ Tandai Selesai")+'</button>';
+    html += '<button class="action-btn half-btn '+(s.status==="setengah"?"is-active":"")+'" data-action="toggle-half">◐ Setengah Mengerjakan</button>';
+    html += '</div>';
+    if(s.status !== "belum"){
+      html += '<button class="reset-link" data-action="reset-status">Reset ke Belum Dikerjakan</button>';
+    }
+    html += '</div>';
+
+    html += '</article>';
+    return html;
+  }
+
+  function renderTasks(){
+    TASKS.forEach(function(t, i){ t._num = i+1; });
+    var filtered = TASKS.filter(function(t){
+      if(currentFilter === "semua") return true;
+      return state[t.id].status === currentFilter;
+    });
+    var container = document.getElementById("taskList");
+    if(filtered.length === 0){
+      container.innerHTML = '<div class="empty-state">Tidak ada tugas pada kategori ini.</div>';
+      return;
+    }
+    container.innerHTML = filtered.map(taskCardHTML).join("");
+  }
+
+  function renderHistory(){
+    var list = document.getElementById("historyList");
+    if(history.length === 0){
+      list.innerHTML = '<p style="padding:10px 0;">Belum ada notifikasi.</p>';
+      return;
+    }
+    list.innerHTML = history.map(function(h){
+      var dt = new Date(h.time);
+      var timeStr = String(dt.getHours()).padStart(2,"0")+":"+String(dt.getMinutes()).padStart(2,"0")+" · "+dt.getDate()+" "+MONTH_NAMES[dt.getMonth()];
+      return '<div class="history-item"><span class="h-time">'+timeStr+'</span>'+escapeHtml(h.message)+'</div>';
+    }).join("");
+  }
+
+  function renderAll(){
+    renderProgress();
+    renderTasks();
+    renderHistory();
+  }
+
+  // ---------------- EVENTS: filters ----------------
+  document.getElementById("filterRow").addEventListener("click", function(e){
+    var btn = e.target.closest(".filter-btn");
+    if(!btn) return;
+    currentFilter = btn.dataset.filter;
+    document.querySelectorAll(".filter-btn").forEach(function(b){ b.classList.toggle("active", b===btn); });
+    renderTasks();
+  });
+
+  // ---------------- EVENTS: task actions (delegated) ----------------
+  document.getElementById("taskList").addEventListener("click", function(e){
+    var article = e.target.closest(".task");
+    if(!article) return;
+    var id = article.dataset.id;
+    var action = e.target.closest("[data-action]");
+    if(!action) return;
+    var actName = action.dataset.action;
+    var s = state[id];
+
+    if(actName === "toggle-done"){
+      s.status = (s.status === "selesai") ? "belum" : "selesai";
+      delete openNotesEditor[id];
+    } else if(actName === "toggle-half"){
+      if(s.status === "setengah"){
+        openNotesEditor[id] = true;
+      } else {
+        openNotesEditor[id] = true;
+      }
+    } else if(actName === "edit-notes"){
+      openNotesEditor[id] = true;
+    } else if(actName === "cancel-notes"){
+      delete openNotesEditor[id];
+    } else if(actName === "save-notes"){
+      var doneVal = article.querySelector('textarea[data-field="done"]').value;
+      var todoVal = article.querySelector('textarea[data-field="todo"]').value;
+      s.notes.done = doneVal;
+      s.notes.todo = todoVal;
+      s.status = "setengah";
+      delete openNotesEditor[id];
+    } else if(actName === "reset-status"){
+      if(confirm("Reset status tugas ini ke Belum Dikerjakan? Catatan yang tersimpan akan tetap ada.")){
+        s.status = "belum";
+        delete openNotesEditor[id];
+      } else {
+        return;
+      }
+    }
+
+    saveState(state);
+    renderAll();
+  });
+
+  // ---------------- NOTIFICATIONS ----------------
+  function pushToast(message, critical){
+    var stack = document.getElementById("toast-stack");
+    var el = document.createElement("div");
+    el.className = "toast" + (critical ? " critical" : "");
+    el.textContent = message;
+    stack.appendChild(el);
+    setTimeout(function(){
+      el.classList.add("leaving");
+      setTimeout(function(){ el.remove(); }, 260);
+    }, 8000);
+  }
+
+  function notify(task, kind){
+    var s = state[task.id];
+    var isHalf = s.status === "setengah";
+    var msg;
+    if(kind === "overdue"){
+      msg = isHalf
+        ? '⏰ Tenggat "'+task.title+'" sudah lewat! Segera lengkapi dan kumpulkan tugasmu.'
+        : '⏰ Tenggat "'+task.title+'" sudah lewat! Segera kerjakan dan kumpulkan tugasmu.';
+    } else if(kind === "h1"){
+      msg = isHalf
+        ? '🔥 Tinggal 1 jam menuju tenggat "'+task.title+'". Lengkapi tugas ini karena akan memasuki masa tenggat!'
+        : '🔥 Tinggal 1 jam menuju tenggat "'+task.title+'". Segera lakukan pengerjaan!';
+    } else { // h24
+      msg = isHalf
+        ? '🔔 "'+task.title+'" sudah memasuki masa tenggat H-1. Lengkapi tugas ini karena akan memasuki masa tenggat!'
+        : '🔔 "'+task.title+'" sudah memasuki masa tenggat H-1. Segera lakukan pengerjaan!';
+    }
+
+    pushToast(msg, kind !== "h24");
+    history.unshift({time:new Date().toISOString(), message:msg});
+    saveHistory(history);
+    renderHistory();
+
+    if(typeof Notification !== "undefined" && Notification.permission === "granted"){
+      try{
+        new Notification("PKKMB FEB UPNVJ 2026", {body: msg, icon: LOGO_URL});
+      }catch(err){ /* ignore */ }
+    }
+  }
+
+  function checkDeadlines(){
+    var now = new Date();
+    var changed = false;
+    TASKS.forEach(function(task){
+      var s = state[task.id];
+      if(s.status === "selesai") return;
+      var deadlineDate = new Date(task.deadline);
+      var diff = deadlineDate - now;
+      if(diff <= 0){
+        if(!s.flags.overdue){ s.flags.overdue = true; changed = true; notify(task, "overdue"); }
+      } else if(diff <= 3600000){
+        if(!s.flags.h1){ s.flags.h1 = true; changed = true; notify(task, "h1"); }
+      } else if(diff <= 86400000){
+        if(!s.flags.h24){ s.flags.h24 = true; changed = true; notify(task, "h24"); }
+      }
+    });
+    if(changed) saveState(state);
+  }
+
+  // periodic tick to keep countdown chips + deadline checks fresh
+  setInterval(function(){
+    checkDeadlines();
+    renderTasks(); // refresh countdown labels
+  }, 30000);
+
+  document.addEventListener("visibilitychange", function(){
+    if(document.visibilityState === "visible"){
+      checkDeadlines();
+      renderAll();
+    }
+  });
+
+  // ---------------- NOTIFICATION PERMISSION BANNER ----------------
+  function initBanner(){
+    var dismissed = localStorage.getItem(BANNER_KEY) === "1";
+    var supported = typeof Notification !== "undefined";
+    var banner = document.getElementById("notifBanner");
+    if(supported && Notification.permission === "default" && !dismissed){
+      banner.style.display = "flex";
+    }
+    document.getElementById("btnEnableNotif").addEventListener("click", function(){
+      if(supported){
+        Notification.requestPermission().finally(function(){
+          banner.style.display = "none";
+          localStorage.setItem(BANNER_KEY, "1");
+        });
+      } else {
+        banner.style.display = "none";
+      }
+    });
+    document.getElementById("btnDismissBanner").addEventListener("click", function(){
+      banner.style.display = "none";
+      localStorage.setItem(BANNER_KEY, "1");
+    });
+  }
+
+  // ---------------- WEB APP MANIFEST (best-effort, for hosted use) ----------------
+  function initManifest(){
+    try{
+      var manifest = {
+        name: "List Tugas PKKMB FEB UPNVJ 2026",
+        short_name: "Tugas PKKMB",
+        start_url: ".",
+        display: "standalone",
+        background_color: "#0b1220",
+        theme_color: "#0b1220",
+        icons: [
+          {src: LOGO_URL, sizes:"192x192", type:"image/jpeg"},
+          {src: LOGO_URL, sizes:"512x512", type:"image/jpeg"}
+        ]
+      };
+      var blob = new Blob([JSON.stringify(manifest)], {type:"application/json"});
+      var url = URL.createObjectURL(blob);
+      var link = document.createElement("link");
+      link.rel = "manifest";
+      link.href = url;
+      document.head.appendChild(link);
+    }catch(e){ /* non-fatal */ }
+  }
+
+  // ---------------- INIT ----------------
+  checkDeadlines();
+  renderAll();
+  initBanner();
+  initManifest();
+
+})();
+</script>
+</body>
+</html>
